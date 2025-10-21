@@ -1,0 +1,12 @@
+<h2>User list</h2>
+<ul>
+    @for (item of users(); track $index) {
+        <li>
+            {{item.username}} {{item.email}}
+            <div class="actions">
+                <button (click)="editUser(item)">Editar</button>
+                <button (click)="deleteUser(item.id)">Eliminar</button>
+            </div>
+        </li>
+    }
+</ul>

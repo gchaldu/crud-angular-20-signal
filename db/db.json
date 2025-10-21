@@ -1,0 +1,34 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "admin",
+      "password": "1234",
+      "email": "admin@gmail.com"
+    },
+    {
+      "id": "2",
+      "username": "pepe",
+      "password": "AAAA",
+      "email": "pep@gmail.com"
+    },
+    {
+      "id": "ad8e",
+      "username": "gchaldu",
+      "password": "1234",
+      "email": "pepe@gmail"
+    },
+    {
+      "id": "5be6",
+      "username": "mauro",
+      "password": "12234",
+      "email": "mauro@gmail.com"
+    },
+    {
+      "id": "cc2d",
+      "username": "caro",
+      "password": "123",
+      "email": "caro@gmail.com"
+    }
+  ]
+}
